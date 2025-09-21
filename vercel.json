@@ -1,0 +1,9 @@
+{
+  "buildCommand": "hugo --gc --minify",
+  "outputDirectory": "public",
+  "installCommand": "yum install -y hugo",
+  "devCommand": "hugo server -D",
+  "env": {
+    "HUGO_VERSION": "0.150.0"
+  }
+}

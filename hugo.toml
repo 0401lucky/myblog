@@ -1,0 +1,168 @@
+baseURL = "https://0401lucky.github.io/myblog/"
+title = "我的博客"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh-cn"
+theme = "PaperMod"
+
+[pagination]
+pagerSize = 10
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[minify]
+disableXML = true
+
+[markup]
+[markup.goldmark]
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.highlight]
+noClasses = false
+codeFences = true
+guessSyntax = true
+lineNos = true
+style = "github"
+
+[languages]
+[languages.zh-cn]
+languageName = "中文"
+weight = 1
+title = "我的博客"
+[languages.zh-cn.params]
+homeInfoParams.Title = "欢迎来到我的博客 👋"
+homeInfoParams.Content = "这里记录我的学习和思考"
+
+[languages.en]
+languageName = "English"
+weight = 2
+title = "My Blog"
+[languages.en.params]
+homeInfoParams.Title = "Welcome to My Blog 👋"
+homeInfoParams.Content = "Recording my learning and thoughts"
+
+[params]
+env = "production"
+author = "Your Name"
+defaultTheme = "auto"
+disableThemeToggle = false
+
+ShowReadingTime = true
+ShowShareButtons = true
+ShowPostNavLinks = true
+ShowBreadCrumbs = true
+ShowCodeCopyButtons = true
+ShowWordCount = true
+ShowRssButtonInSectionTermList = true
+UseHugoToc = true
+disableSpecial1stPost = false
+disableScrollToTop = false
+comments = false
+hidemeta = false
+hideSummary = false
+showtoc = false
+tocopen = false
+
+[params.assets]
+favicon = "/favicon.ico"
+favicon16x16 = "/favicon-16x16.png"
+favicon32x32 = "/favicon-32x32.png"
+apple_touch_icon = "/apple-touch-icon.png"
+
+[params.label]
+text = "我的博客"
+icon = "/apple-touch-icon.png"
+iconHeight = 35
+
+[params.profileMode]
+enabled = false
+title = "我的博客"
+subtitle = "记录学习和思考"
+imageUrl = ""
+imageWidth = 120
+imageHeight = 120
+imageTitle = ""
+
+[[params.profileMode.buttons]]
+name = "Posts"
+url = "posts"
+
+[[params.profileMode.buttons]]
+name = "Tags"
+url = "tags"
+
+[params.homeInfoParams]
+Title = "欢迎来到我的博客 👋"
+Content = "这里记录我的学习和思考，分享技术心得与生活感悟。"
+
+[[params.socialIcons]]
+name = "github"
+url = "https://github.com/0401lucky"
+
+[[params.socialIcons]]
+name = "email"
+url = "mailto:your-email@example.com"
+
+[params.analytics.google]
+SiteVerificationTag = ""
+
+[params.analytics.bing]
+SiteVerificationTag = ""
+
+[params.analytics.yandex]
+SiteVerificationTag = ""
+
+[params.cover]
+hidden = true
+hiddenInList = true
+hiddenInSingle = true
+
+[params.editPost]
+URL = "https://github.com/0401lucky/myblog/tree/main/content"
+Text = "建议编辑"
+appendFilePath = true
+
+[params.fuseOpts]
+isCaseSensitive = false
+shouldSort = true
+location = 0
+distance = 1000
+threshold = 0.4
+minMatchCharLength = 0
+keys = [ "title", "permalink", "summary", "content" ]
+
+[menu]
+[[menu.main]]
+identifier = "home"
+name = "首页"
+url = "/"
+weight = 10
+
+[[menu.main]]
+identifier = "posts"
+name = "文章"
+url = "/posts/"
+weight = 20
+
+[[menu.main]]
+identifier = "archives"
+name = "归档"
+url = "/archives/"
+weight = 30
+
+[[menu.main]]
+identifier = "tags"
+name = "标签"
+url = "/tags/"
+weight = 40
+
+[[menu.main]]
+identifier = "search"
+name = "搜索"
+url = "/search/"
+weight = 50
+
+[outputs]
+home = [ "HTML", "RSS", "JSON" ]
